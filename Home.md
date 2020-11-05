@@ -1,1 +1,1 @@
-* Documentación en español
+* [Documentación en español](https://github.com/AlexCortinas/spl-js-engine/wiki/Documentaci%C3%B3n)
