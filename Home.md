@@ -1,1 +1,2 @@
-* [Documentación en español](https://github.com/AlexCortinas/spl-js-engine/wiki/Documentaci%C3%B3n)
+* [Documentación en español](https://github.com/AlexCortinas/spl-js-engine/wiki/Documentaci%C3%B3n
+* [Video created for SPLC 2022](https://user-images.githubusercontent.com/2972475/178159001-a9128f51-0f3a-439c-b892-0663608b5c4e.mp4)
